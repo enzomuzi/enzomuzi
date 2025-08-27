@@ -8,8 +8,8 @@
 ## 🚀 Sobre Mim
 
 - 🌱 Atualmente estou aprendendo **Java/Angular**.
-- 🔹 Experiência: Desenvolvimento de Software utilizando PHP, Laravel, Java, Spring Boot, Nuxt.js, Javascript, Typescript, Angular, Docker e MySQL. 
-- 💼 Trabalho como **Desenvolvedor Full Stack no Grupo Faveni**.
+- 🔹 Experiência: Desenvolvimento de Software utilizando PHP, Laravel, Java, Spring Boot, Javascript, Typescript, Angular, Docker e MySQL. 
+- 💼 Trabalho como **Desenvolvedor Full Stack**.
 - 🎯 Meu objetivo para 2025 é **Expandir minhas habilidades e levar inovação ao meu local de trabalho**.
 - ⚡ Fato curioso: **Amante de músicas, carros e natureza**.
 
@@ -22,8 +22,6 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
 ![Docker](https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 
