@@ -1,5 +1,5 @@
 # Olá! Eu sou Enzo Muzi 👋
-Mid-Level Software Developer | Full Stack Developer
+**Mid-Level Software Developer | Full Stack Developer**
 
 Desenvolvedor de Software com experiência no desenvolvimento de aplicações web e sistemas corporativos, atuando principalmente com Java, Spring Boot, Quarkus, Angular, e TypeScript.
 
